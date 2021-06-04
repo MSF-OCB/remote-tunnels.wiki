@@ -26,3 +26,8 @@ post-stop script
     echo stopped tunnel
 end script
 ```
+
+You may start/stop/get status of such service, by typing e.g.
+```bash
+$ sudo initctl status autossh-tunnel-sshrelay1
+
