@@ -10,7 +10,6 @@ stop on runlevel [06]
 
 nice 0
 
-expect fork
 respawn
 respawn limit 5 10
 
