@@ -10,7 +10,6 @@ stop on runlevel [06]
 
 nice 0
 
-expect fork
 respawn
 respawn limit 5 10
 
@@ -20,7 +19,7 @@ end script
 
 script
     exec curl -L https://github.com/MSF-OCB/remote-tunnels/raw/master/synology/start-autossh-tunnel.sh | \
-      bash -s -- 7109 sshrelay2.ocb.msf.org /root/id_tunnel
+      bash -s -- 7109 sshrelay2.ocb.msf.org /root/id_tunnel &
 end script
 
 post-stop script
