@@ -14,7 +14,7 @@ respawn
 respawn limit 5 10
 
 pre-start script
-    echo starting tunnel to sshrelay2 || true
+    echo starting tunnel
 end script
 
 script
@@ -23,6 +23,6 @@ script
 end script
 
 post-stop script
-    echo stopped tunnel to sshrelay2 || true
+    echo stopped tunnel
 end script
 ```
