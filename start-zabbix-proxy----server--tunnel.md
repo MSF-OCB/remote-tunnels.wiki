@@ -1,3 +1,7 @@
+Another service needs to be created, one per tunnel, in /etc/init/, the service will then download the script to start a tunnel from GitHub using cURL and execute it:
+
+***
+
 description "start zabbix tunnel"
 
 author "MSF OCB"
@@ -20,3 +24,5 @@ end script
 
 post-stop script
     echo stopped zabbix tunnel
+
+***
