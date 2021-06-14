@@ -27,7 +27,7 @@ post-stop script
 end script
 ```
 
-You may start/stop/get status of such service, by typing e.g.
+You can start/stop/get status of such a service, by typing e.g.
 ```bash
 $ sudo initctl status autossh-tunnel-sshrelay1
-
+```
