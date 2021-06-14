@@ -1,5 +1,4 @@
-# Another service needs to be created, one per tunnel, in /etc/init/, the service will then download the script to start a tunnel from GitHub using cURL # and execute it:
-
+Another service needs to be created, one per tunnel, in /etc/init/, the service will then download the script to start a tunnel from GitHub using cURL and execute it:
 
 ```bash
 description "start zabbix tunnel"
@@ -26,8 +25,8 @@ post-stop script
     echo stopped zabbix tunnel
 ```
 
-You may start/stop/get status of such service, by typing
+You can start/stop/get status of such a service, by typing
 
 ```bash
 $ sudo initctl status start_zabbix_tunnel
-
+```
