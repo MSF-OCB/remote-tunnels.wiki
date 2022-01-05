@@ -2,7 +2,7 @@ A service needs to be created, one per relay, in `/etc/init/`,
 the service will then download the script to start a tunnel from GitHub using cURL and execute it.
 
 In the code below, you should:
-1. Replace XXXX by the port defined for this Nestor instance in json/tunnels.d/synology-tunnels.json
+1. Replace `XXXX` by the port defined for this Nestor instance in json/tunnels.d/synology-tunnels.json
 1. Replace the domain name for the relay, we should have 3 services, each having one of these relay domains:
    1. sshrelay1.ocb.msf.org
    1. sshrelay2.ocb.msf.org
